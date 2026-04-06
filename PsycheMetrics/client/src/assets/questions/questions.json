@@ -1,0 +1,5 @@
+[
+  { "id": 1, "text": "Describe a situation where you felt most alive.", "type": "open" },
+  { "id": 2, "text": "How do you handle unexpected changes in plans?", "type": "open" },
+  { "id": 3, "text": "What motivates you more: recognition or inner satisfaction?", "type": "open" }
+]
